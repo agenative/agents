@@ -3,10 +3,13 @@ from google.adk.tools.mcp_tool.mcp_toolset import McpToolset
 from mcp import StdioServerParameters
 import os
 
-# Load instructions from prompts.md
-from .prompt_utils import load_prompts
 
-prompts_txt = load_prompts('agents/summerplan/prompts.md')
+
+# Load instructions from prompts.md
+from .utils import load_prompts, load_skills
+
+prompts_txt = load_prompts('agents/web_automation/prompts.md')
+skill_toolset = load_skills(['agents/web_automation/skills/subscribe-activities'])
 
 playwright_tools = McpToolset(
     connection_params=StdioServerParameters(
@@ -17,8 +20,8 @@ playwright_tools = McpToolset(
 
 root_agent = Agent(
     model=f"azure/{os.environ['AZURE_DEPLOYMENT']}",
-    name='root_agent',
-    description='A helpful assistant for user questions.',
+    name='WebAppTestAgent',
+    description='A Web App Testing Agent that can use Playwright to interact with web pages and perform tasks based on user instructions to complete the test tasks.',
     instruction=prompts_txt,
-    tools=[playwright_tools],
+    tools=[playwright_tools, skill_toolset],
 )

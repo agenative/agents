@@ -1,0 +1,434 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - navigation:
+      - list:
+        - listitem:
+          - link "Skip to main content" [ref=e4] [cursor=pointer]:
+            - /url: "#wb-cont"
+        - listitem:
+          - link "Skip to GenAI Chatbot" [ref=e5] [cursor=pointer]:
+            - /url: "#chat-icon"
+        - listitem:
+          - link "Skip to \"About government\"" [ref=e6] [cursor=pointer]:
+            - /url: "#wb-info"
+        - listitem:
+          - link "Switch to basic HTML version" [ref=e7] [cursor=pointer]:
+            - /url: "?wbdisable=true"
+    - banner [ref=e8]:
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - heading "Language selection" [level=2] [ref=e12]
+          - list [ref=e15]:
+            - listitem [ref=e16]:
+              - link "Français" [ref=e17] [cursor=pointer]:
+                - /url: /fr/agence-revenu.html
+        - link "Government of Canada / Gouvernement du Canada" [ref=e19] [cursor=pointer]:
+          - /url: /en.html
+          - img "Government of Canada" [ref=e20]
+          - generic [ref=e21]: / Gouvernement du Canada
+        - generic [ref=e22]:
+          - heading "Search" [level=2] [ref=e23]
+          - search [ref=e24]:
+            - generic [ref=e25]:
+              - generic [ref=e26]: Search CRA
+              - combobox "Search CRA" [ref=e27]
+              - listbox
+            - button " Search" [ref=e29] [cursor=pointer]:
+              - generic [ref=e30]: 
+              - generic [ref=e31]: Search
+      - separator [ref=e32]
+      - generic [ref=e34]:
+        - navigation [ref=e36]:
+          - heading "Menu" [level=2] [ref=e37]
+          - button "Main Menu. Press the SPACEBAR to expand or the escape key to collapse this menu. Use the Up and Down arrow keys to choose a submenu item. Press the Enter or Right arrow key to expand it, or the Left arrow or Escape key to collapse it. Use the Up and Down arrow keys to choose an item on that level and the Enter key to access it." [ref=e38] [cursor=pointer]:
+            - generic [ref=e39]: Main
+            - text: Menu
+            - generic [ref=e40]: 
+        - generic [ref=e42]:
+          - heading "Sign in" [level=2] [ref=e43]
+          - link "CRA sign in" [ref=e44] [cursor=pointer]:
+            - /url: /en/revenue-agency/services/e-services/cra-login-services.html
+      - navigation [ref=e45]:
+        - heading "You are here:" [level=2] [ref=e46]
+        - list [ref=e48]:
+          - listitem [ref=e49]:
+            - link "Canada.ca" [ref=e50] [cursor=pointer]:
+              - /url: /en.html
+  - main [ref=e51]:
+    - generic [ref=e52]:
+      - generic [ref=e56]:
+        - heading "Canada Revenue Agency (CRA)" [level=1] [ref=e57]
+        - link "Sign in to a CRA account" [ref=e58] [cursor=pointer]:
+          - /url: /en/revenue-agency/services/e-services/cra-login-services.html
+        - paragraph [ref=e59]: Administers tax, benefits, and related programs for the Government of Canada and for most provinces and territories.
+      - generic [ref=e62]:
+        - heading "Most requested" [level=2] [ref=e63]
+        - list [ref=e64]:
+          - listitem [ref=e65]:
+            - text: •
+            - link "Payroll deductions calculator" [ref=e66] [cursor=pointer]:
+              - /url: /en/revenue-agency/services/e-services/digital-services-businesses/payroll-deductions-online-calculator.html
+          - listitem [ref=e67]:
+            - text: •
+            - link "Ready to file your GST/HST return" [ref=e68] [cursor=pointer]:
+              - /url: /en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/file-gst-hst-return/how-file.html#h_3
+          - listitem [ref=e69]:
+            - text: •
+            - link "Benefits payment dates" [ref=e70] [cursor=pointer]:
+              - /url: /en/services/benefits/calendar.html
+          - listitem [ref=e71]:
+            - text: •
+            - link "Forms and publications" [ref=e72] [cursor=pointer]:
+              - /url: /en/revenue-agency/services/forms-publications.html
+          - listitem [ref=e73]:
+            - text: •
+            - link "Skip the Line – Get faster help from the CRA" [ref=e74] [cursor=pointer]:
+              - /url: /en/revenue-agency/get-faster-help-cra.html
+      - generic [ref=e76]:
+        - heading "Services and information" [level=2] [ref=e77]
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - heading "Income tax" [level=3] [ref=e80]:
+              - link "Income tax" [ref=e81] [cursor=pointer]:
+                - /url: /en/services/taxes/income-tax.html
+            - paragraph [ref=e82]: Personal, business, corporation, trust, and non-resident income tax, taxes for someone who died
+          - generic [ref=e83]:
+            - heading "Payments" [level=3] [ref=e84]:
+              - link "Payments" [ref=e85] [cursor=pointer]:
+                - /url: /en/revenue-agency/services/payments.html
+            - paragraph [ref=e86]: How to send money to the CRA, receive your payments, options if you are unable to pay a debt
+          - generic [ref=e87]:
+            - heading "Tax credits and benefits for individuals" [level=3] [ref=e88]:
+              - link "Tax credits and benefits for individuals" [ref=e89] [cursor=pointer]:
+                - /url: /en/services/taxes/child-and-family-benefits.html
+            - paragraph [ref=e90]: Payment dates, eligibility for children, caregivers, people with disabilities, workers and others
+          - generic [ref=e91]:
+            - heading "GST/HST" [level=3] [ref=e92]:
+              - link "GST/HST" [ref=e93] [cursor=pointer]:
+                - /url: /en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses.html
+            - paragraph [ref=e94]: GST/HST accounts, collect and remit the tax, file a return, claim rebates, search the GST/HST registry
+          - generic [ref=e95]:
+            - heading "Payroll" [level=3] [ref=e96]:
+              - link "Payroll" [ref=e97] [cursor=pointer]:
+                - /url: /en/revenue-agency/services/tax/businesses/topics/payroll.html
+            - paragraph [ref=e98]: Payroll accounts, deductions and contributions, information returns, and benefits and allowances
+          - generic [ref=e99]:
+            - heading "Business registration" [level=3] [ref=e100]:
+              - link "Business registration" [ref=e101] [cursor=pointer]:
+                - /url: /en/services/taxes/business-registration.html
+            - paragraph [ref=e102]: Get a business number (BN) or program accounts, find an existing BN, changes to a business
+          - generic [ref=e103]:
+            - heading "Charities and giving" [level=3] [ref=e104]:
+              - link "Charities and giving" [ref=e105] [cursor=pointer]:
+                - /url: /en/services/taxes/charities.html
+            - paragraph [ref=e106]: How to register and run a charity, charities listings, and charitable tax credits
+          - generic [ref=e107]:
+            - heading "Savings and pension plans" [level=3] [ref=e108]:
+              - link "Savings and pension plans" [ref=e109] [cursor=pointer]:
+                - /url: /en/services/taxes/savings-and-pension-plans.html
+            - paragraph [ref=e110]: Tax-free savings accounts, registered savings plans, pooled pension plans, and plan administration
+          - generic [ref=e111]:
+            - heading "Excise and specialty taxes" [level=3] [ref=e112]:
+              - link "Excise and specialty taxes" [ref=e113] [cursor=pointer]:
+                - /url: /en/services/taxes/excise-taxes-duties-and-levies.html
+            - paragraph [ref=e114]: Duties, customs, charges, tax on underused housing, luxury items, digital services revenue
+          - generic [ref=e115]:
+            - heading "Scams and fraud" [level=3] [ref=e116]:
+              - link "Scams and fraud" [ref=e117] [cursor=pointer]:
+                - /url: /en/revenue-agency/corporate/scams-fraud.html
+            - paragraph [ref=e118]: Protect yourself against scams, how to report scams, identity theft, or tax cheating
+          - generic [ref=e119]:
+            - heading "Support in difficult situations" [level=3] [ref=e120]:
+              - link "Support in difficult situations" [ref=e121] [cursor=pointer]:
+                - /url: /en/revenue-agency/services/support-difficult-situations.html
+            - paragraph [ref=e122]: Tariffs, situations of abuse or disaster, CRA debt, past COVID-19 relief
+          - generic [ref=e123]:
+            - heading "Compliance and enforcement" [level=3] [ref=e124]:
+              - link "Compliance and enforcement" [ref=e125] [cursor=pointer]:
+                - /url: /en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance.html
+            - paragraph [ref=e126]: Reporting obligations, debt collection, audits, taxpayer relief, objections or appeals
+      - generic [ref=e129]:
+        - heading "Contact us" [level=2] [ref=e130]
+        - list [ref=e131]:
+          - listitem [ref=e132]:
+            - link "Contact the CRA" [ref=e133] [cursor=pointer]:
+              - /url: /en/revenue-agency/corporate/contact-information.html
+          - listitem [ref=e134]:
+            - link "Update your information" [ref=e135] [cursor=pointer]:
+              - /url: /en/revenue-agency/services/update-information-cra.html
+          - listitem [ref=e136]:
+            - link "Send service feedback" [ref=e137] [cursor=pointer]:
+              - /url: /en/revenue-agency/services/make-a-service-complaint.html
+      - generic [ref=e138]:
+        - generic [ref=e139]:
+          - generic [ref=e141]:
+            - heading "About the CRA" [level=2] [ref=e142]
+            - list [ref=e143]:
+              - listitem [ref=e144]:
+                - link "Mandate" [ref=e145] [cursor=pointer]:
+                  - /url: /en/revenue-agency/corporate/about-canada-revenue-agency-cra/mission-vision-values.html
+              - listitem [ref=e146]:
+                - link "Organizational structure" [ref=e147] [cursor=pointer]:
+                  - /url: /en/revenue-agency/corporate/about-canada-revenue-agency-cra/canada-revenue-agency-structure-operational-framework.html
+              - listitem [ref=e148]:
+                - link "Transparency" [ref=e149] [cursor=pointer]:
+                  - /url: /en/revenue-agency/corporate/about-canada-revenue-agency-cra/transparency-proactive-disclosure-canada-revenue-agency.html
+              - listitem [ref=e150]:
+                - link "Accessibility" [ref=e151] [cursor=pointer]:
+                  - /url: /en/revenue-agency/corporate/about-canada-revenue-agency-cra/accessibility.html
+              - listitem [ref=e152]:
+                - link "Job opportunities" [ref=e153] [cursor=pointer]:
+                  - /url: /en/revenue-agency/corporate/careers-cra.html
+              - listitem [ref=e154]:
+                - link "Reports" [ref=e155] [cursor=pointer]:
+                  - /url: /en/revenue-agency/programs/about-canada-revenue-agency-cra/corporate-reports-information.html
+              - listitem [ref=e156]:
+                - link "Taxpayer Bill of Rights" [ref=e157] [cursor=pointer]:
+                  - /url: /en/revenue-agency/corporate/about-canada-revenue-agency-cra/taxpayer-bill-rights.html
+              - listitem [ref=e158]:
+                - link "Security and privacy" [ref=e159] [cursor=pointer]:
+                  - /url: /en/revenue-agency/corporate/security.html
+              - listitem [ref=e160]:
+                - link "Submit accessibility feedback" [ref=e161] [cursor=pointer]:
+                  - /url: /en/revenue-agency/corporate/about-canada-revenue-agency-cra/accessibility/submitting-feedback-about-accessibility.html
+              - listitem [ref=e162]:
+                - text: "More:"
+                - link "About the CRA" [ref=e163] [cursor=pointer]:
+                  - /url: /en/revenue-agency/corporate/about-canada-revenue-agency-cra.html
+          - generic [ref=e165]:
+            - heading "On social media" [level=2] [ref=e166]
+            - list [ref=e167]:
+              - listitem [ref=e168]:
+                - 'link "Facebook: CanRevAgency" [ref=e169] [cursor=pointer]':
+                  - /url: https://www.facebook.com/canrevagency
+                  - generic [ref=e170]: "Facebook:"
+                  - text: CanRevAgency
+              - listitem [ref=e171]:
+                - 'link "X: CanRevAgency" [ref=e172] [cursor=pointer]':
+                  - /url: https://twitter.com/CanRevAgency
+                  - generic [ref=e173]: "X:"
+                  - text: CanRevAgency
+              - listitem [ref=e174]:
+                - 'link "YouTube: CanRevAgency" [ref=e175] [cursor=pointer]':
+                  - /url: https://www.youtube.com/user/CanRevAgency
+                  - generic [ref=e176]: "YouTube:"
+                  - text: CanRevAgency
+              - listitem [ref=e177]:
+                - 'link "LinkedIn: cra-arc" [ref=e178] [cursor=pointer]':
+                  - /url: https://www.linkedin.com/company/cra-arc
+                  - generic [ref=e179]: "LinkedIn:"
+                  - text: cra-arc
+              - listitem [ref=e180]:
+                - 'link "Instagram: CanRevAgency" [ref=e181] [cursor=pointer]':
+                  - /url: http://www.instagram.com/canrevagency
+                  - generic [ref=e182]: "Instagram:"
+                  - text: CanRevAgency
+        - generic [ref=e183]:
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - heading "Minister" [level=2] [ref=e186]
+              - generic [ref=e189]:
+                - heading "The Honourable François-Philippe Champagne" [level=3] [ref=e191]:
+                  - link "The Honourable François-Philippe Champagne" [ref=e192] [cursor=pointer]:
+                    - /url: /en/government/ministers/francois-philippe-champagne.html
+                - img "The Honourable François-Philippe Champagne" [ref=e194]
+                - paragraph [ref=e196]: Minister of Finance and National Revenue
+            - generic [ref=e197]:
+              - heading "Secretary of State" [level=2] [ref=e198]
+              - generic [ref=e201]:
+                - heading "The Honourable Wayne Long" [level=3] [ref=e203]:
+                  - link "The Honourable Wayne Long" [ref=e204] [cursor=pointer]:
+                    - /url: /en/government/secretaries-of-state/wayne-long.html
+                - img "The Honourable Wayne Long" [ref=e206]
+                - paragraph [ref=e208]: Secretary of State (Canada Revenue Agency and Financial Institutions)
+            - generic [ref=e209]:
+              - heading "Parliamentary secretary" [level=2] [ref=e210]
+              - generic [ref=e213]:
+                - heading "Ryan Turnbull" [level=3] [ref=e215]:
+                  - link "Ryan Turnbull" [ref=e216] [cursor=pointer]:
+                    - /url: /en/government/management/ryan-turnbull.html
+                - img "Ryan Turnbull" [ref=e218]
+                - paragraph [ref=e220]: Parliamentary Secretary to the Minister of Finance and National Revenue and Parliamentary Secretary to the Secretary of State (Canada Revenue Agency and Financial Institutions)
+          - generic [ref=e222]:
+            - heading "Taxpayers' Ombudsperson" [level=2] [ref=e223]
+            - heading "Office of the Taxpayers' Ombudsperson" [level=3] [ref=e224]:
+              - link "Office of the Taxpayers' Ombudsperson" [ref=e225] [cursor=pointer]:
+                - /url: https://www.canada.ca/en/taxpayers-ombudsperson.html
+      - generic [ref=e227]:
+        - generic [ref=e228]:
+          - heading "News" [level=2] [ref=e229]
+          - list [ref=e230]:
+            - listitem [ref=e231]:
+              - link "Canadians experience improved service delivery and responsiveness from the CRA this tax season" [ref=e232] [cursor=pointer]:
+                - /url: https://www.canada.ca/en/revenue-agency/news/2026/05/canadians-experience-improved-service-delivery-and-responsiveness-from-the-cra-this-tax-season.html
+              - generic [ref=e233]:
+                - text: "["
+                - time [ref=e234]: 2026-05-06 16:49
+                - text: "]"
+            - listitem [ref=e235]:
+              - link "Canada Groceries and Essentials Benefit one-time top-up payment to make groceries and other essentials more affordable is coming June 5" [ref=e236] [cursor=pointer]:
+                - /url: https://www.canada.ca/en/revenue-agency/news/2026/04/canada-groceries-and-essentials-benefit-one-time-top-up-payment-to-make-groceries-and-other-essentials-more-affordable-is-coming-june-5.html
+              - generic [ref=e237]:
+                - text: "["
+                - time [ref=e238]: 2026-04-17 10:00
+                - text: "]"
+            - listitem [ref=e239]:
+              - link "The Minister of Finance and National Revenue and the Secretary of State (Canada Revenue Agency and Financial Institutions) mark the launch of the 2026 tax-filing season" [ref=e240] [cursor=pointer]:
+                - /url: https://www.canada.ca/en/revenue-agency/news/2026/02/the-minister-of-finance-and-national-revenue-and-the-secretary-of-state-canada-revenue-agency-and-financial-institutions-mark-the-launch-of-the-202.html
+              - generic [ref=e241]:
+                - text: "["
+                - time [ref=e242]: 2026-02-23 10:20
+                - text: "]"
+          - paragraph [ref=e243]:
+            - text: "More:"
+            - link "CRA news and tax tips" [ref=e244] [cursor=pointer]:
+              - /url: /en/revenue-agency/news/newsroom.html
+        - generic [ref=e245]:
+          - heading "Features" [level=2] [ref=e246]
+          - generic [ref=e247]:
+            - link "Host a Free Tax Clinic Register your organization to help individuals with a modest income access credits and benefits." [ref=e249] [cursor=pointer]:
+              - /url: /en/revenue-agency/services/tax/individuals/community-volunteer-income-tax-program/lend-a-hand-community-organizations.html
+              - generic [ref=e250]:
+                - heading "Host a Free Tax Clinic" [level=3] [ref=e251]
+                - paragraph [ref=e252]: Register your organization to help individuals with a modest income access credits and benefits.
+            - link "Taxology podcast Here for your listening pleasure, and to help you understand taxes. Tune in today!" [ref=e254] [cursor=pointer]:
+              - /url: /en/revenue-agency/news/cra-multimedia-library/podcasts.html
+              - generic [ref=e255]:
+                - heading "Taxology podcast" [level=3] [ref=e256]
+                - paragraph [ref=e257]: Here for your listening pleasure, and to help you understand taxes. Tune in today!
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - log
+            - generic [ref=e258]:
+              - paragraph [ref=e261]: Hi! I am the Canada Revenue Agency's GenAI chatbot. Select the icon or press Ctrl+Shift+H to start a chat.
+              - button "Canada Revenue Agency (CRA) Chatbot. Select the icon or press Ctrl+Shift+H to start a chat." [ref=e262] [cursor=pointer]
+    - generic [ref=e263]:
+      - heading "Page details" [level=2] [ref=e264]
+      - generic [ref=e270]:
+        - heading "Give feedback about this page" [level=3] [ref=e271]
+        - group "Did you find what you were looking for?" [ref=e273]:
+          - generic [ref=e274]: Did you find what you were looking for?
+          - generic [ref=e275]:
+            - button "Yes" [ref=e276] [cursor=pointer]
+            - button "No" [ref=e277] [cursor=pointer]
+        - text: 
+      - generic [ref=e363]:
+        - term [ref=e364]:
+          - paragraph [ref=e365]:
+            - generic [ref=e366]: "Date modified:"
+        - definition [ref=e367]:
+          - paragraph [ref=e369]:
+            - time [ref=e371]:
+              - generic [ref=e372]: 2026-02-10
+  - contentinfo [ref=e280]:
+    - heading "About this site" [level=2] [ref=e281]
+    - navigation [ref=e284]:
+      - heading "Canada Revenue Agency (CRA)" [level=3] [ref=e285]
+      - list [ref=e286]:
+        - listitem [ref=e287]:
+          - link "Contact the CRA" [ref=e288] [cursor=pointer]:
+            - /url: /en/revenue-agency/corporate/contact-information.html
+        - listitem [ref=e289]:
+          - link "Update your information" [ref=e290] [cursor=pointer]:
+            - /url: /en/revenue-agency/services/update-information-cra.html
+        - listitem [ref=e291]:
+          - link "About the CRA" [ref=e292] [cursor=pointer]:
+            - /url: /en/revenue-agency/corporate/about-canada-revenue-agency-cra.html
+    - navigation [ref=e295]:
+      - heading "Government of Canada" [level=3] [ref=e296]
+      - list [ref=e297]:
+        - listitem [ref=e298]:
+          - link "All contacts" [ref=e299] [cursor=pointer]:
+            - /url: /en/contact.html
+        - listitem [ref=e300]:
+          - link "Departments and agencies" [ref=e301] [cursor=pointer]:
+            - /url: /en/government/dept.html
+        - listitem [ref=e302]:
+          - link "About government" [ref=e303] [cursor=pointer]:
+            - /url: /en/government/system.html
+      - heading "Themes and topics" [level=4]:
+        - generic [ref=e304]: Themes and topics
+      - list [ref=e305]:
+        - listitem [ref=e306]:
+          - link "Jobs" [ref=e307] [cursor=pointer]:
+            - /url: /en/services/jobs.html
+        - listitem [ref=e308]:
+          - link "Immigration and citizenship" [ref=e309] [cursor=pointer]:
+            - /url: /en/services/immigration-citizenship.html
+        - listitem [ref=e310]:
+          - link "Travel and tourism" [ref=e311] [cursor=pointer]:
+            - /url: https://travel.gc.ca/
+        - listitem [ref=e312]:
+          - link "Business" [ref=e313] [cursor=pointer]:
+            - /url: /en/services/business.html
+        - listitem [ref=e314]:
+          - link "Benefits" [ref=e315] [cursor=pointer]:
+            - /url: /en/services/benefits.html
+        - listitem [ref=e316]:
+          - link "Health" [ref=e317] [cursor=pointer]:
+            - /url: /en/services/health.html
+        - listitem [ref=e318]:
+          - link "Taxes" [ref=e319] [cursor=pointer]:
+            - /url: /en/services/taxes.html
+        - listitem [ref=e320]:
+          - link "Environment and natural resources" [ref=e321] [cursor=pointer]:
+            - /url: /en/services/environment.html
+        - listitem [ref=e322]:
+          - link "National security and defence" [ref=e323] [cursor=pointer]:
+            - /url: /en/services/defence.html
+        - listitem [ref=e324]:
+          - link "Culture, history and sport" [ref=e325] [cursor=pointer]:
+            - /url: /en/services/culture.html
+        - listitem [ref=e326]:
+          - link "Policing, justice and emergencies" [ref=e327] [cursor=pointer]:
+            - /url: /en/services/policing.html
+        - listitem [ref=e328]:
+          - link "Transport and infrastructure" [ref=e329] [cursor=pointer]:
+            - /url: /en/services/transport.html
+        - listitem [ref=e330]:
+          - link "Canada and the world" [ref=e331] [cursor=pointer]:
+            - /url: https://www.international.gc.ca/world-monde/index.aspx?lang=eng
+        - listitem [ref=e332]:
+          - link "Money and finances" [ref=e333] [cursor=pointer]:
+            - /url: /en/services/finance.html
+        - listitem [ref=e334]:
+          - link "Science and innovation" [ref=e335] [cursor=pointer]:
+            - /url: /en/services/science.html
+        - listitem [ref=e336]:
+          - link "Indigenous Peoples" [ref=e337] [cursor=pointer]:
+            - /url: /en/services/indigenous-peoples.html
+        - listitem [ref=e338]:
+          - link "Veterans and military" [ref=e339] [cursor=pointer]:
+            - /url: /en/services/veterans-military.html
+        - listitem [ref=e340]:
+          - link "Youth" [ref=e341] [cursor=pointer]:
+            - /url: /en/services/youth.html
+        - listitem [ref=e342]:
+          - link "Manage life events" [ref=e343] [cursor=pointer]:
+            - /url: /en/services/life-events.html
+    - generic [ref=e345]:
+      - navigation [ref=e346]:
+        - heading "Government of Canada Corporate" [level=3] [ref=e347]
+        - list [ref=e348]:
+          - listitem [ref=e349]:
+            - link "Social media" [ref=e350] [cursor=pointer]:
+              - /url: https://www.canada.ca/en/social.html
+          - listitem [ref=e351]:
+            - text: •
+            - link "Mobile applications" [ref=e352] [cursor=pointer]:
+              - /url: https://www.canada.ca/en/mobile.html
+          - listitem [ref=e353]:
+            - text: •
+            - link "About Canada.ca" [ref=e354] [cursor=pointer]:
+              - /url: https://www.canada.ca/en/government/about-canada-ca.html
+          - listitem [ref=e355]:
+            - text: •
+            - link "Terms and conditions" [ref=e356] [cursor=pointer]:
+              - /url: /en/transparency/terms.html
+          - listitem [ref=e357]:
+            - text: •
+            - link "Privacy" [ref=e358] [cursor=pointer]:
+              - /url: /en/revenue-agency/corporate/privacy-notice.html
+      - img "Symbol of the Government of Canada" [ref=e360]

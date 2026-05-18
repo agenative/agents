@@ -1,7 +1,7 @@
-.PHONY: adkagents
+.PHONY: adk
 
-adkagents: check-playwright
-	uv run adk web agents
+adk: check-playwright
+	./run.sh
 
 check-playwright:
 	@which npx > /dev/null 2>&1 || (echo "npx not found. Install Node.js first." && exit 1)

@@ -1,7 +1,21 @@
 #!/bin/bash
 AGENT_NAME=$1
 
+# Ensure Chrome is stopped when the script exits
+trap 'scripts/stop-chrome.sh' EXIT
+
+kill_port_8000() {
+  local pid
+  pid=$(lsof -ti tcp:8000 2>/dev/null)
+  if [ -n "$pid" ]; then
+    echo "Killing process(es) occupying port 8000: $pid"
+    kill -9 $pid 2>/dev/null
+    sleep 1
+  fi
+}
+
 run_with_restart() {
+  kill_port_8000
   echo "Press 'r' to restart."
   set -m  # Enable job control so background jobs get their own process group
   while true; do

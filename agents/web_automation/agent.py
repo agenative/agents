@@ -8,13 +8,13 @@ import os
 # Load instructions from prompts.md
 from .utils import load_prompts, load_skills
 
-prompts_txt = load_prompts('agents/web_automation/prompts.md')
-skill_toolset = load_skills(['agents/web_automation/skills/subscribe-activities'])
+prompts_txt = load_prompts('agents/web_automation/prompt.md')
+skill_toolset = load_skills(['agents/web_automation/skills/reserve-tpl-pass'])
 
 playwright_tools = McpToolset(
     connection_params=StdioServerParameters(
         command="npx",
-        args=["@playwright/mcp@latest"],
+        args=["@playwright/mcp@latest", "--cdp-endpoint", "http://localhost:9222"],
     ),
 )
 

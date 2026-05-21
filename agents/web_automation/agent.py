@@ -1,5 +1,6 @@
 from google.adk.agents import Agent
 from google.adk.tools.mcp_tool.mcp_toolset import McpToolset
+from google.adk.tools.mcp_tool.mcp_session_manager import StdioConnectionParams
 from mcp import StdioServerParameters
 import os
 
@@ -12,9 +13,12 @@ prompts_txt = load_prompts('agents/web_automation/prompt.md')
 skill_toolset = load_skills(['agents/web_automation/skills/reserve-tpl-pass'])
 
 playwright_tools = McpToolset(
-    connection_params=StdioServerParameters(
-        command="npx",
-        args=["@playwright/mcp@latest", "--cdp-endpoint", "http://localhost:9222"],
+    connection_params=StdioConnectionParams(
+        server_params=StdioServerParameters(
+            command="npx",
+            args=["@playwright/mcp@latest", "--cdp-endpoint", "http://localhost:9222"],
+        ),
+        timeout=300.0,
     ),
 )
 

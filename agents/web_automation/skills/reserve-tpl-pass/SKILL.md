@@ -10,8 +10,8 @@ Search one by one to see if there are any available passes for:
 - Ripley’s Aquarium of Canada
 - Toronto Zoo
 - Reptilia
-- Ontario Science Centre
 - Toronto Railway Museum
+- Ontario Science Centre
 - Cathedral Bluffs Symphony Orchestra
 
  for any Saturday or Sunday. 
@@ -25,6 +25,8 @@ If more date can be reserved, please check those dates to see any Saturday or Su
 Do not finalise any reservation, just report the availability status of the passes for the above mentioned attractions.
 
 If other day is available, please continue to check if there are any Saturday or Sunday availability for reservation and include the date in the report.
+
+
 
 
 ### Sample Report format
@@ -60,4 +62,7 @@ Sundays in May 2026 (3, 10, 17, 24, 31) – all “Not Available.”
 1. **Report only what you actually verify**: Do NOT assume or guess availability status.
 2. **Look for available dates**: If it shows a "Show first available offer" link or button, click it and inspect the available dates.
 3. **Always expand the calendar**: After clicking "Show first available offer", you MUST click "Reserve different date" to open the full month calendar. Check every Saturday and Sunday in the calendar for availability. Do NOT stop at the first available date.
-4. **Check one attraction at a time**: Use the search/filter box to search for each attraction individually. Read the status from the filtered view (showing only that attraction), then clear the search and repeat for the next. This prevents misattributing availability messages between adjacent cards.
+4. **Check one attraction at a time**: Use the search/filter box to search for each attraction individually.
+5. **Click on the dropdown box to filter by attraction name**: The attraction text input is a dropdown that filters the list of attractions. Type the name of the attraction and click on the name that shows up in the dropdown box. Then, click the apply filters button to show only that attraction.
+6. In the single attraction view, read the status from the filtered view (showing only that attraction), then clear the search and repeat for the next. This prevents misattributing availability messages between adjacent cards.
+

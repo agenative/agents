@@ -237,3 +237,7 @@ Temporary Items
 .apdisk
 
 .playwright-mcp
+.adk
+agents/web_automation/.adk
+agents/web_automation/.adk/*
+
